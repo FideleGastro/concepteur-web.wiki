@@ -6,3 +6,7 @@
 
 [Planning](https://github.com/FideleGastro/concepteur-web/blob/master/document/Planning%20CONCEPTEUR%20DEVELOPPEUR%20WEB%20Toulouse_2017_2018%20en%20CP.pdf)
 
+## Slack
+
+[Rejoindre sur le slack](https://conceptorz.slack.com)
+
