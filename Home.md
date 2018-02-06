@@ -12,9 +12,9 @@
 
 ## Github
 
-### [Elodie](https://github.com/Elodeesign/aries_concepteur) AS _l'unique_
-### [Rafix](https://github.com/FideleGastro/concepteur-web)
-### [Clément]()
+### [Elodie](https://github.com/Elodeesign/aries_concepteur) _Elodeesign_
+### [Rafix](https://github.com/FideleGastro/concepteur-web)  _FideleGastro_
+### [Clément]() _blackholesun24_
 ### [Cyril]()
 ### [Jordan]()
 ### [Youness]()
