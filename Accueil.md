@@ -7,4 +7,3 @@ https://github.com/FideleGastro/concepteur-web/blob/master/document/2017_2018_Pr
 
 https://github.com/FideleGastro/concepteur-web/blob/master/document/Planning%20CONCEPTEUR%20DEVELOPPEUR%20WEB%20Toulouse_2017_2018%20en%20CP.pdf
 
-#test
