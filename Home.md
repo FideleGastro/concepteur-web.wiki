@@ -8,7 +8,7 @@
 
 ## Slack
 
-[<img height="13" width="13" src="https://cdn.worldvectorlogo.com/logos/slack-1.svg"> Rejoindre le slack](https://conceptorz.slack.com)
+[<img height="13" width="13" src="https://cdn.worldvectorlogo.com/logos/slack-1.svg"> Rejoindre le slack Conceptorz](https://conceptorz.slack.com)
 
 ## Github
 
