@@ -1,12 +1,2 @@
 Concepteur web // 2017-2018
 
-Cours avec pascal: 
-
-1. les bases HTML/CSS/PHP/MySQL
-
-Marmito project:
-{description}
-
-https://github.com/FideleGastro/concepteur-web/tree/master/project-toto
-{url}
-{url}
