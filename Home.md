@@ -8,5 +8,5 @@
 
 ## Slack
 
-[<img height="30" width="30" src="https://cdn.worldvectorlogo.com/logos/slack-1.svg">Rejoindre sur le slack](https://conceptorz.slack.com)
+[<img height="15" width="15" src="https://cdn.worldvectorlogo.com/logos/slack-1.svg">Rejoindre sur le slack](https://conceptorz.slack.com)
 
