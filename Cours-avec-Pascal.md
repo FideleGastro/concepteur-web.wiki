@@ -10,6 +10,8 @@ Il s'agit non plus de faire venir le consommateur dans son établissement, mais 
 ### Les besoins
 Notre client souhaite faire développer un site Internet sur mesure qui sera le noeud central de son business. L'investissement initial devrait rapidement être rentabilisé par les économies réalisées grâce à "l'automatisation" de nombreux process.
 
+
+## Exemple de l’exercice 
 https://github.com/FideleGastro/concepteur-web/tree/master/project-toto 
 {url} 
 {url}
