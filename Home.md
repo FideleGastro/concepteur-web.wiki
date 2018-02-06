@@ -15,8 +15,8 @@
 ### [Elodie](https://github.com/Elodeesign/aries_concepteur) _Elodeesign_
 ### [Rafix](https://github.com/FideleGastro/concepteur-web)  _FideleGastro_
 ### [Clément]() _blackholesun24_
-### [Cyril]()
-### [Jordan]()
+### [Cyril]() _maseen_
+### [Jordan]() _JordanBeziau_
 ### [Youness]()
 ### []()
 
