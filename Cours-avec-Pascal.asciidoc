@@ -1,4 +1,4 @@
-1. les bases HTML/CSS/PHP/MySQL
+# Les bases HTML/CSS/PHP/MySQL
 
 Marmito project: {description}
 
