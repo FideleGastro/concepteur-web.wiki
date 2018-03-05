@@ -6,7 +6,7 @@ outil: [xtensio](https://xtensio.com/)
 
 [_exemple_](https://github.com/mathieux51/HowTo-RSK/tree/master/docs/III.realisation/6.Developper-une-interface-utilisateur/1.creation-persona)
 
-## Création de l'UXmap
+## Création de l'UX map
 
 outil: [uxpressia](https://uxpressia.com/)
 
