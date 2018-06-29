@@ -6,9 +6,7 @@
 
 [Planning](https://github.com/FideleGastro/concepteur-web/blob/master/document/Planning%20CONCEPTEUR%20DEVELOPPEUR%20WEB%20Toulouse_2017_2018%20en%20CP.pdf)
 
-## Projet de fin d'année
-
-[Cahier des charges](https://github.com/FideleGastro/concepteur-web/blob/master/document/Cahier%20des%20%20charges.pdf)
+[Cahier des charges - projet de fin d'année](https://github.com/FideleGastro/concepteur-web/blob/master/document/Cahier%20des%20%20charges.pdf)
 
 ## Github
 
