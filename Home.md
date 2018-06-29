@@ -6,9 +6,9 @@
 
 [Planning](https://github.com/FideleGastro/concepteur-web/blob/master/document/Planning%20CONCEPTEUR%20DEVELOPPEUR%20WEB%20Toulouse_2017_2018%20en%20CP.pdf)
 
-## Slack
+## Projet de fin d'année
 
-[<img height="13" width="13" src="https://cdn.worldvectorlogo.com/logos/slack-1.svg"> Rejoindre le slack Conceptorz](https://conceptorz.slack.com)
+[Cahier des charges](https://github.com/FideleGastro/concepteur-web/blob/master/document/Cahier%20des%20%20charges.pdf)
 
 ## Github
 
@@ -20,8 +20,6 @@
 ### [Youness]()
 ### []()
 
-## Projet de fin d'année
+## Slack
 
-[Cahier des charges](https://github.com/FideleGastro/concepteur-web/blob/master/document/Cahier%20des%20%20charges.pdf)
-
-
+[<img height="13" width="13" src="https://cdn.worldvectorlogo.com/logos/slack-1.svg"> Rejoindre le slack Conceptorz](https://conceptorz.slack.com)
